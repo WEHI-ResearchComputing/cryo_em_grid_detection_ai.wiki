@@ -3,7 +3,7 @@
 3. [Watch this video about grids in cryo-EM](https://www.youtube.com/watch?v=uHbyk2_tZn4)
 4. [Watch this complex video that shows you more details about using the cyro-EM machine and grids](https://www.youtube.com/watch?v=h7Mz_cTciFw)
 
-## WEHI Video
+## WEHI Recordings
 Watch the following videos for a clearer overview understanding
 - [Explanation of Grid view with Josh Hardy - cryo-EM-20220802_151613-Meeting Recording](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2Fcryo%2DEM%2FRecordings%2FExplanation%20of%20Grid%20view%20with%20Josh%20Hardy%20%2D%20cryo%2DEM%2D20220802%5F151613%2DMeeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
 - [Meeting with Andrew Leis - 08_08_2020](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/_layouts/15/stream.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2Fcryo%2DEM%2FRecordings%2FMeeting%20with%20Andrew%20Leis%20%2D%2008%5F08%5F2020%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview)
