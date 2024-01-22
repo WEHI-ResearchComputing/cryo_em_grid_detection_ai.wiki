@@ -3,7 +3,9 @@
 [CryoSpark on Milton](https://wehieduau.sharepoint.com/sites/TEMPO/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTEMPO%2FShared%20Documents%2FResources%2FCryoSPARC%2FHardy%5FCryoSPARC%5FNegative%5FStain%5FTutorial%2Epdf&parent=%2Fsites%2FTEMPO%2FShared%20Documents%2FResources%2FCryoSPARC)
 
 
-## RELION (REgularised LIkelihood OptimisatioN) is a software package used in cryo-electron microscopy (cryo-EM), a technique for imaging frozen-hydrated specimens at cryogenic temperatures. RELION is particularly known for its use in the processing of single-particle analysis data in cryo-EM.
+## RELION (REgularised LIkelihood OptimisatioN) 
+
+Relion is a software package used in cryo-electron microscopy (cryo-EM), a technique for imaging frozen-hydrated specimens at cryogenic temperatures. RELION is particularly known for its use in the processing of single-particle analysis data in cryo-EM.
 
 
 1. [Download Relion APP](https://www3.mrc-lmb.cam.ac.uk/relion//index.php/Download_&_install)
