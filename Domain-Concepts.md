@@ -28,17 +28,17 @@ Cryo-Electron Microscopy (Cryo-EM) is a powerful technique used in structural bi
 
 In the context of Cryo-Electron Microscopy (Cryo-EM), various specialised terminologies are used to describe the components and processes involved in preparing and imaging samples. 
 
-### Atlas
-- In Cryo-EM, an **atlas** refers to the comprehensive map or overview of the entire grid that has been prepared with the sample for imaging. Just like a geographical atlas shows maps of different regions, in Cryo-EM, an atlas of a grid provides a visual overview of the entire sample grid, showing different squares (areas) where data can potentially be collected. This atlas is used to navigate and select specific areas on the grid for detailed imaging.
+### Atlas (in Cryo-EM)
+An **atlas** is a visual overview map of a Cryo-EM grid, showing different areas where samples are placed for imaging. It helps researchers identify and select specific parts of the grid for detailed study.
 
-### Grid
-- The **grid** in Cryo-EM is a very thin, usually metallic mesh that supports the sample. The grid is made up of squares (meshes) and is designed to be sturdy enough to support the sample while being transparent to electrons for imaging.
+### Grid (in Cryo-EM)
+A **grid** is a thin, metallic mesh that supports the sample in Cryo-Electron Microscopy. It's designed to be strong enough to hold the sample while allowing electrons to pass through for imaging.
 
-### Square (Mesh)
-- Each **square** or **mesh** is a component of the grid, comprising the network of lines that create small openings or holes. You can think of it as the individual "tiles" or "panels" on a larger "mosaic" that is the grid.
+### Square (Mesh) (in Cryo-EM)
+A **square** or **mesh** is part of the grid's structure, consisting of lines that form small openings or holes to hold the sample for imaging.
 
-### Hole
-- A **hole** refers to the actual openings or spaces within the mesh of the grid where the sample is suspended. These holes are critical because they are the areas through which electrons pass to generate the images in Cryo-EM. 
+### Hole (in Cryo-EM)
+A **hole** in the grid's mesh is where the sample is placed. These openings are crucial for allowing electrons to pass through and capture images of the sample.
 
-### Exposure
-- **Exposure** in Cryo-EM terminology pertains to the amount of electron dose or the duration for which the sample is exposed to the electron beam during imaging. 
+### Exposure (in Cryo-EM)
+**Exposure** refers to the amount of electron beam dose given to the sample during imaging. It's adjusted to obtain clear images without damaging the sample.
