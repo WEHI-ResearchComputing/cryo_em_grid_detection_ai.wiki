@@ -12,7 +12,7 @@ Get acquainted with the project's objectives, timelines, and your role as a WEHI
 
 ### Deep Dive into Cryo-EM
 
-As you familiarize yourself with the project, it's essential to understand the core concepts and workflow of Cryo-EM.
+As you familiarise yourself with the project, it's essential to understand the core concepts and workflow of Cryo-EM.
 
 ### [Domain Concepts](Domain-Concepts)
 Delve into the Cryo-EM terminology, including the roles of grids, atlases, squares, holes, and exposure in the imaging process. This foundational knowledge is crucial for grasping the technical aspects of your research.
