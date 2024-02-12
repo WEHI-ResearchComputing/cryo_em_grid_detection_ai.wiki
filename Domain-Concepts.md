@@ -26,13 +26,13 @@ Cryo-Electron Microscopy (Cryo-EM) is a powerful technique used in structural bi
 # Terminology
 ![Cryo-em Terminologies](https://i.ibb.co/QXJdb62/Screenshot-2024-02-12-at-11-27-41-am.png)
 
-In the context of Cryo-Electron Microscopy (Cryo-EM), various specialized terminologies are used to describe the components and processes involved in preparing and imaging samples. Understanding these terms can help in grasping the intricacies of the Cryo-EM workflow. Here's a simplified explanation of the terms you've asked about, likening some of them to more familiar concepts for clarity:
+In the context of Cryo-Electron Microscopy (Cryo-EM), various specialised terminologies are used to describe the components and processes involved in preparing and imaging samples. 
 
 ### Atlas
 - In Cryo-EM, an **atlas** refers to the comprehensive map or overview of the entire grid that has been prepared with the sample for imaging. Just like a geographical atlas shows maps of different regions, in Cryo-EM, an atlas of a grid provides a visual overview of the entire sample grid, showing different squares (areas) where data can potentially be collected. This atlas is used to navigate and select specific areas on the grid for detailed imaging.
 
 ### Grid
-- The **grid** in Cryo-EM is a very thin, usually metallic mesh that supports the sample. It's somewhat akin to the frame that holds the canvas in painting; however, instead of canvas, you have a thin film or layer where the sample is placed for imaging. The grid is made up of squares (meshes) and is designed to be sturdy enough to support the sample while being transparent to electrons for imaging.
+- The **grid** in Cryo-EM is a very thin, usually metallic mesh that supports the sample. The grid is made up of squares (meshes) and is designed to be sturdy enough to support the sample while being transparent to electrons for imaging.
 
 ### Square (Mesh)
 - Each **square** or **mesh** is a component of the grid, comprising the network of lines that create small openings or holes. You can think of it as the individual "tiles" or "panels" on a larger "mosaic" that is the grid.
