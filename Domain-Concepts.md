@@ -28,17 +28,17 @@ Cryo-Electron Microscopy (Cryo-EM) is a powerful technique used in structural bi
 
 In the context of Cryo-Electron Microscopy (Cryo-EM), various specialised terminologies are used to describe the components and processes involved in preparing and imaging samples. 
 
-### Atlas (in Cryo-EM)
+### Atlas 
 An **atlas** is a visual overview map of a Cryo-EM grid, showing different areas where samples are placed for imaging. It helps researchers identify and select specific parts of the grid for detailed study.
 
-### Grid (in Cryo-EM)
+### Grid 
 A **grid** is a thin, metallic mesh that supports the sample in Cryo-Electron Microscopy. It's designed to be strong enough to hold the sample while allowing electrons to pass through for imaging.
 
-### Square (Mesh) (in Cryo-EM)
+### Square (Mesh) 
 A **square** or **mesh** is part of the grid's structure, consisting of lines that form small openings or holes to hold the sample for imaging.
 
-### Hole (in Cryo-EM)
+### Hole 
 A **hole** in the grid's mesh is where the sample is placed. These openings are crucial for allowing electrons to pass through and capture images of the sample.
 
-### Exposure (in Cryo-EM)
+### Exposure 
 **Exposure** refers to the amount of electron beam dose given to the sample during imaging. It's adjusted to obtain clear images without damaging the sample.
