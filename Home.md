@@ -1,43 +1,24 @@
 
-
 # Welcome to the Cryo-EM Grid Detection AI Wiki!
 
-This wiki serves as a comprehensive guide for newcomers, particularly WEHI student interns, embarking on their journey into the fascinating world of Cryo-Electron Microscopy (Cryo-EM) and its application in AI-driven grid detection. Here, you'll find everything needed to get started, from overviews of the domain to detailed instructions on accessing specialized software and data.
+This wiki is your starting point for diving into the exciting intersection of Cryo-Electron Microscopy (Cryo-EM) and Artificial Intelligence (AI), focusing on grid detection. Here's how to navigate your journey:
 
-## [Overview](Overview)
-Begin your journey with a high-level introduction to Cryo-EM, its significance in structural biology, and the revolutionary impact of AI on this field. Discover how this technology allows scientists to visualize biomolecules in unprecedented detail.
+## Getting Started
+- [**Overview**](Overview): A brief introduction to Cryo-EM and the revolutionary role of AI in this field. Understand why this technology is a game-changer in structural biology.
+- [**Onboarding for WEHI Interns**](Onboarding): Key information about the project, your role, and what to expect as a WEHI intern.
 
-## [Onboarding WEHI Student Intern Project](Onboarding)
-Get acquainted with the project's objectives, timelines, and your role as a WEHI intern. This section will outline the expectations and provide you with the initial steps to integrate into the project seamlessly.
+## Building Your Foundation
+- [**Domain Concepts**](Domain-Concepts): Familiarize yourself with Cryo-EM's critical terms such as "grid," "atlas," "square," "hole," and "exposure." A strong grasp of these concepts is essential for understanding the workflow and challenges in Cryo-EM.
+- [**Recommended Reading**](Recommended-Reading): Curated resources to deepen your knowledge. From foundational texts to cutting-edge research, these readings cover the essentials and beyond.
 
-### Deep Dive into Cryo-EM
+## Preparing for Your Project
+- [**Software and Platform Overview**](Software-and-Platform): An introduction to the tools and platforms you'll be using. Discover the software for Cryo-EM analysis, AI modeling, and how these resources fit into your research.
+- [**Requesting Access**](Request-Access): Step-by-step guidance on obtaining access to necessary data and software tools. Follow these instructions to ensure you're equipped with everything you need.
 
-As you familiarise yourself with the project, it's essential to understand the core concepts and workflow of Cryo-EM.
+## Launching Your Research
+1. **Set Your Goals**: Define what you aim to achieve with your project. Consider identifying a specific challenge in Cryo-EM grid detection that AI could address.
+2. **Develop Your Strategy**: Outline how you'll approach your research. Which data will you use? How will AI be applied to improve grid detection?
+3. **Join the Community**: Engage with fellow researchers and the broader Cryo-EM and AI communities. Participation in forums and workshops is invaluable for gaining insights, receiving feedback, and fostering collaborations.
 
-### [Domain Concepts](Domain-Concepts)
-Delve into the Cryo-EM terminology, including the roles of grids, atlases, squares, holes, and exposure in the imaging process. This foundational knowledge is crucial for grasping the technical aspects of your research.
-
-### [Recommended Reading](Recommended-Reading)
-Enhance your understanding of Cryo-EM through a curated list of articles, journals, and books. This compilation covers everything from basic principles to advanced topics in Cryo-EM and AI applications.
-
-### Preparing for Your Project
-
-With a solid understanding of Cryo-EM, you're ready to embark on your research project.
-
-### [Software and Platform](Software-and-Platform)
-Explore the software and platforms that will support your research. This section introduces the tools for Cryo-EM data analysis, AI model development, and grid detection, guiding you through their features and applications.
-
-### [Request Access](Request-Access)
-Learn how to request access to the necessary datasets and software tools. Follow the step-by-step instructions to ensure you have everything needed to begin your research.
-
-### Embarking on Your Research
-
-Now that you're equipped with the knowledge and tools, you're ready to define your research goals and start making discoveries.
-
-- **Identify Your Research Goal**: Narrow down your focus within the broad field of Cryo-EM grid detection. What specific problems are you passionate about solving?
-- **Plan Your Approach**: With your goal in mind, outline your research methodology. Consider how AI can be applied to enhance Cryo-EM grid detection and what data will be most valuable.
-- **Engage with the Community**: Join forums, workshops, and seminars. Engaging with the Cryo-EM and AI research communities will provide insights, feedback, and potential collaborations.
-
-### Conclusion
-
-This wiki is designed to guide you through the initial stages of your Cryo-EM grid detection project. By following these steps, you will gain a comprehensive understanding of the field, access essential resources, and be well-prepared to contribute to the cutting-edge research at WEHI. Welcome aboard, and we look forward to the innovative solutions you will bring to the challenges of Cryo-EM.
+## Wrapping Up
+This compact guide aims to streamline your entry into the Cryo-EM field, focusing on AI's application in grid detection. By following these steps, you'll be well-prepared to contribute meaningfully to our project and the broader scientific community. Welcome to the team, and we're excited to see the impact of your work!
