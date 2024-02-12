@@ -1,3 +1,4 @@
+# Software and Platform
 To delve into the resources WEHI offers for advancing your research, here's how you can get access to some powerful tools:
 
 ## High-Performance Computing (HPC) at WEHI
@@ -10,6 +11,8 @@ For those focusing on cryo-electron microscopy, CryoSPARC offers a suite of tool
 TEMPO provides a wealth of learning materials, including lecture recordings and valuable resources to assist in your research. You're encouraged to explore these at your leisure. For access to TEMPO, reach out to Dr. Hardy at [hardy.j@wehi.edu.au](mailto:hardy.j@wehi.edu.au).
 
 Remember to explore the resource pages for additional help, scripts, and downloadable files that could be instrumental for your work.
+
+# Data
 
 ## Access Data
 1. Login to [OnDemand](https://rap.wehi.edu.au/)*
