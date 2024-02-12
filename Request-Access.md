@@ -14,7 +14,7 @@ Remember to explore the resource pages for additional help, scripts, and downloa
 
 # Data
 
-## Access Data
+## Access Cryo-EM Image Data
 1. Login to [OnDemand](https://rap.wehi.edu.au/)*
 2. Request access to the [raw data](https://ondemand.hpc.wehi.edu.au/pun/sys/dashboard/files/fs//vast/projects/cryo_em_grid_detection_ai/raw_data) via support@wehi.edu.au
 
