@@ -8,7 +8,7 @@ This wiki is your starting point for diving into the exciting intersection of Cr
 - [**Onboarding for WEHI Interns**](Onboarding): Key information about the project, your role, and what to expect as a WEHI intern.
 
 ## Building Your Foundation
-- [**Domain Concepts**](Domain-Concepts): Familiarize yourself with Cryo-EM's critical terms such as "grid," "atlas," "square," "hole," and "exposure." A strong grasp of these concepts is essential for understanding the workflow and challenges in Cryo-EM.
+- [**Domain Concepts**](Domain-Concepts): Familiarise yourself with Cryo-EM's critical terms such as "grid," "atlas," "square," "hole," and "exposure." A strong grasp of these concepts is essential for understanding the workflow and challenges in Cryo-EM.
 - [**Recommended Reading**](Recommended-Reading): Curated resources to deepen your knowledge. From foundational texts to cutting-edge research, these readings cover the essentials and beyond.
 
 ## Preparing for Your Project
