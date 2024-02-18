@@ -8,7 +8,7 @@ For computational projects that require substantial processing power, WEHI's HPC
 For those focusing on cryo-electron microscopy, CryoSPARC offers a suite of tools for processing data. Access can be requested by contacting [support@wehi.edu.au](mailto:support@wehi.edu.au).
 
 ## TEMPO
-TEMPO provides a wealth of learning materials, including lecture recordings and valuable resources to assist in your research. You're encouraged to explore these at your leisure. For access to TEMPO, reach out to Dr. Hardy at [hardy.j@wehi.edu.au](mailto:hardy.j@wehi.edu.au).
+TEMPO provides a wealth of learning materials, including lecture recordings and valuable resources to assist in your research. You're encouraged to explore these at your leisure. For access to TEMPO, reach out to Dr. J. Hardy.
 
 Remember to explore the resource pages for additional help, scripts, and downloadable files that could be instrumental for your work.
 
