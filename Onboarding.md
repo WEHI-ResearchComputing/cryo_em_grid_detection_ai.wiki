@@ -1,7 +1,7 @@
 Watch the following videos for a clearer overview understanding:
 
 1. [Look through the Overview of cryo-EM](Overview)
-2. [Final Presentation Semester 2 2022 (Internal)](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/cryo-EM/Handan%20and%20Rose%20cryo-EM%20Student%20Presentations-20221208_140745-Meeting%20Recording.mp4?csf=1&web=1&e=2LQ5U8&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19) and [other final presentations](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/cryo-EM/Final%20Presentations?csf=1&web=1&e=Wg5qYX)
+2. [Final Presentation Semester 2 2022 (Internal) and other final presentations](https://wehieduau.sharepoint.com/:f:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/cryo-EM/Final%20Presentations?csf=1&web=1&e=Wg5qYX)
 3. [Link to Summer 2023/2024 Student Intern technical notes (Internal)](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120008FF8F20683AC284798EA496C639CC069&id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2Fcryo%2DEM%2FSummer%202023%202024%20Technical%20notes&viewid=afd55542%2D8e3a%2D4327%2D95f9%2D63450ae10d2a)
 4. [Check out the information about cryo-EM in the Research Computing website at WEHI (Internal)](https://wehieduau.sharepoint.com/sites/rc2/_layouts/15/search.aspx/siteall?q=cryo)
 5. [Watch the video about Introduction to Single Particle Data Analysis Using cryoSPARC](https://youtube.com/watch?v=qvufoWHVzBM&si=l97Bwf7SFDmQDhHh)
