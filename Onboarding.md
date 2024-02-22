@@ -6,6 +6,7 @@ Watch the following videos for a clearer overview understanding:
 4. [Check out the information about cryo-EM in the Research Computing website at WEHI (Internal)](https://wehieduau.sharepoint.com/sites/rc2/_layouts/15/search.aspx/siteall?q=cryo)
 5. [Watch the video about Introduction to Single Particle Data Analysis Using cryoSPARC](https://youtube.com/watch?v=qvufoWHVzBM&si=l97Bwf7SFDmQDhHh)
 6. [Read through the cryoSPARC tutorial](https://guide.cryosparc.com/processing-data/get-started-with-cryosparc-introductory-tutorial)
+7. [Watch the 2024-02 Summer 23/24 intern final presentation](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/cryo-EM/Final%20Presentations/2024-02%20Summer%202022%202023%20Final%20cryo-em%20presentation%20-%20Mary,%20Jiahe,%20Manan.mp4?csf=1&web=1&e=AECLdR&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
 Watch the following videos for a clearer domain concepts understanding:
